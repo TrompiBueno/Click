@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>0</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: white;
+    cursor: pointer;
+    user-select: none;
+  }
+</style>
+</head>
+<body>
+
+<script>
+let count = 0;
+
+// Cada vez que haces click en cualquier lugar
+document.body.addEventListener("click", () => {
+  count++;
+  document.title = count; // Actualiza el título de la pestaña
+});
+</script>
+
+</body>
+</html>
